@@ -3,6 +3,8 @@
 ## CCF Conference DDL：
 - https://github.com/ccfddl/ccf-deadlines
 
+## 科研入门指南（南京大学郭兰哲教授网站）：
+- https://github.com/LAMDA-NeSy/Research-Starter-Kit
 ## Paper Writing Tips：
 - 写前必看, 终稿必查, 百家之言和论文写作Skill：https://github.com/MLNLP-World/Paper-Writing-Tips
 - 一个面向论文投稿的BibTeX引用核验工具: https://github.com/MLNLP-World/Paper-BibChecker
