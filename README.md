@@ -6,14 +6,14 @@
 ## 科研入门指南（南京大学[郭兰哲教授网站](https://www.lamda.nju.edu.cn/guolz/)） ：
 - https://github.com/LAMDA-NeSy/Research-Starter-Kit
 
-###📚 如何做科研？
+### 📚 如何做科研？
 ☁️ 如何找论文？
 📄 如何读论文？
 💡 如何想 Idea？
 🎙️ 如何进行学术汇报
 🧭 如何高效 Meeting
 📝 一些好的习惯
-###📄 如何写论文？
+### 📄 如何写论文？
 📝 论文画图指南
 📝 如何写论文-Abstract
 📝 如何写论文-Introduction
@@ -22,7 +22,7 @@
 📝 如何写论文-Experiments
 📝 如何写论文-Reference
 📝 如何 Rebuttal
-###杂项
+### 杂项
 🧳 学术会议参会指南
 💰 有哪些能申请的奖学金
 🤖 AI 辅助科研的一些tips
